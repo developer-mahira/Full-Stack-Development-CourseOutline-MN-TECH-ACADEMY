@@ -19,13 +19,13 @@
 
 ---
 
-## 📖 About This Repository
+##  About This Repository
 
 This repository is the **official, centralized resource hub** for the **Full Stack Web & App Development** course at **MN TECH ACADEMY**. Every module, lecture, assignment, project, and milestone covered in class will be documented and uploaded here in an organized, module-wise structure — giving students one single place to track progress, revise concepts, and showcase their complete learning journey from absolute basics to a deployed, production-ready full stack application.
 
 ---
 
-## 🎯 Repository Purpose
+##  Repository Purpose
 
 This repository will include:
 
@@ -286,7 +286,7 @@ This repository is your complete, structured roadmap — from your very first `<
 ### [MN TECH ACADMEY]
 **Building Future Full Stack Developers**
 
-[![LinkedIn](https://img.shields.io/badge/Follow_Us-bbad79?style=for-the-badge&logo=linkedin&logoColor=000000)](https://linkedin.com/company/your-academy-url)
+[![LinkedIn](https://img.shields.io/badge/Follow_Us-bbad79?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/company/mn-tech-academy)
 
 ⭐ Keep Learning &nbsp;|&nbsp; Keep Building &nbsp;|&nbsp; Keep Growing ⭐
 
