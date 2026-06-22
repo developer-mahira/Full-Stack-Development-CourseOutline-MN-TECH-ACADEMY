@@ -18,27 +18,6 @@
 </div>
 
 ---
-
-##  About This Repository
-
-This repository is the **official, centralized resource hub** for the **Full Stack Web & App Development** course at **MN TECH ACADEMY**. Every module, lecture, assignment, project, and milestone covered in class will be documented and uploaded here in an organized, module-wise structure — giving students one single place to track progress, revise concepts, and showcase their complete learning journey from absolute basics to a deployed, production-ready full stack application.
-
----
-
-##  Repository Purpose
-
-This repository will include:
-
-- Daily class code & live-session recaps
-- Practice exercises and homework
-- Module-wise assignments
-- Mini projects & full capstone projects
-- Notes, references, and cheat sheets
-- Git/GitHub practice logs
-- Deployment guides and live project links
-- Quiz and hackathon resources
-
----
 ---
 
 ##  Course Path Overview
@@ -283,7 +262,7 @@ This repository is your complete, structured roadmap — from your very first `<
 
 <img src="images/academy-logo.jpg" alt="Academy Logo" width="80"/>
 
-### [MN TECH ACADMEY]
+### MN TECH ACADMEY
 **Building Future Full Stack Developers**
 
 [![LinkedIn](https://img.shields.io/badge/Follow_Us-bbad79?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/company/mn-tech-academy)
